@@ -1,0 +1,6 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Replace with your production base URL when deploying
+Sitemap: https://aihub.example.com/sitemap.xml

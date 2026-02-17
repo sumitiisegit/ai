@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n1",
+    "title": "Major AI lab releases new open model",
+    "source": "Tech News",
+    "date": "2025-02-14",
+    "summary": "A leading lab has released a new open-weight model aimed at developers and researchers, with improved reasoning benchmarks.",
+    "url": "https://example.com/news/open-model-2025"
+  },
+  {
+    "id": "n2",
+    "title": "Enterprise adoption of AI assistants doubles",
+    "source": "Business Weekly",
+    "date": "2025-02-12",
+    "summary": "Survey shows more than half of enterprises now use AI coding or writing assistants, with focus on productivity and guardrails.",
+    "url": "https://example.com/news/enterprise-ai-2025"
+  },
+  {
+    "id": "n3",
+    "title": "New regulations for AI in the EU",
+    "source": "Policy Digest",
+    "date": "2025-02-10",
+    "summary": "Updated rules on high-risk AI systems and transparency obligations come into effect; what it means for product teams.",
+    "url": "https://example.com/news/eu-ai-regs"
+  },
+  {
+    "id": "n4",
+    "title": "AI in education: tools for teachers",
+    "source": "EdTech Today",
+    "date": "2025-02-08",
+    "summary": "Roundup of AI tools that help with lesson planning, grading, and personalized learning—with a focus on safety.",
+    "url": "https://example.com/news/ai-education"
+  },
+  {
+    "id": "n5",
+    "title": "Multimodal models: what's next",
+    "source": "AI Research Brief",
+    "date": "2025-02-06",
+    "summary": "Models that combine text, image, and video are improving fast; we look at use cases and limitations.",
+    "url": "https://example.com/news/multimodal-2025"
+  }
+]

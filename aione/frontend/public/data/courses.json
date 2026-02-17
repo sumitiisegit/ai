@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c1",
+    "subsection": "ai_basics",
+    "title": "What is AI? First steps",
+    "description": "A short, friendly intro to AI concepts—no math or coding. Perfect for everyday users.",
+    "level": "beginner",
+    "timeCommitment": "1-3h",
+    "url": "https://example.com/courses/ai-first-steps"
+  },
+  {
+    "id": "c2",
+    "subsection": "ai_basics",
+    "title": "AI in 5 minutes",
+    "description": "Quick video and text explaining how AI works in plain language.",
+    "level": "beginner",
+    "timeCommitment": "<1h",
+    "url": "https://example.com/courses/ai-5-min"
+  },
+  {
+    "id": "c3",
+    "subsection": "ai_basics",
+    "title": "Choosing the right AI tool",
+    "description": "Learn how to pick AI tools for your goals—writing, research, or productivity.",
+    "level": "beginner",
+    "timeCommitment": "1-3h",
+    "url": "https://example.com/courses/choosing-ai-tools"
+  },
+  {
+    "id": "c4",
+    "subsection": "practical_developers",
+    "title": "Code generation with AI",
+    "description": "Use AI to generate boilerplate, refactor code, and explore APIs. Java and .NET examples.",
+    "level": "intermediate",
+    "timeCommitment": "3-5h",
+    "url": "https://example.com/courses/code-gen"
+  },
+  {
+    "id": "c5",
+    "subsection": "practical_developers",
+    "title": "Test generation and debugging",
+    "description": "Generate unit tests and use AI assistants to debug faster.",
+    "level": "intermediate",
+    "timeCommitment": "1-3h",
+    "url": "https://example.com/courses/test-gen"
+  },
+  {
+    "id": "c6",
+    "subsection": "practical_developers",
+    "title": "Documentation and prompts",
+    "description": "Write better docs and prompt examples for your team and tools.",
+    "level": "beginner",
+    "timeCommitment": "1-3h",
+    "url": "https://example.com/courses/docs-prompts"
+  },
+  {
+    "id": "c7",
+    "subsection": "advanced_research",
+    "title": "Large language models under the hood",
+    "description": "Concepts behind LLMs, attention, and scaling. For AI professionals.",
+    "level": "advanced",
+    "timeCommitment": "5+h",
+    "url": "https://example.com/courses/llm-under-hood"
+  },
+  {
+    "id": "c8",
+    "subsection": "advanced_research",
+    "title": "Research methods in ML",
+    "description": "How to read papers, reproduce results, and run simple experiments.",
+    "level": "advanced",
+    "timeCommitment": "5+h",
+    "url": "https://example.com/courses/research-ml"
+  }
+]

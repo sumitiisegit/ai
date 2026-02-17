@@ -1,0 +1,17 @@
+[
+  {
+    "id": "wai-1",
+    "title": "AI in plain language",
+    "description": "AI is software that can learn from examples and do tasks that usually need human thinking—like understanding text, recognizing images, or suggesting what to do next. It doesn't replace you; it helps you work faster and smarter."
+  },
+  {
+    "id": "wai-2",
+    "title": "How AI helps you every day",
+    "description": "From smart replies in email to recommendations on streaming and shopping, AI is already part of daily life. On AI Hub we focus on learning and tools that are useful for work, study, and creativity—without the hype."
+  },
+  {
+    "id": "wai-3",
+    "title": "Safe and practical use",
+    "description": "We curate content and tools that are practical and transparent. We do not include medical AI or financial advice—only learning, productivity, and analysis tools you can try yourself."
+  }
+]

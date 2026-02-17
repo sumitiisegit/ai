@@ -1,0 +1,26 @@
+[
+  {
+    "id": "r1",
+    "title": "Scaling laws for language model performance",
+    "source": "arXiv",
+    "date": "2025-01-15",
+    "summary": "Plain-English summary: This work looks at how model size and data size affect accuracy. Larger models and more data generally help, but gains slow down after a point. Useful for planning training and infrastructure.",
+    "url": "https://arxiv.org/abs/example1"
+  },
+  {
+    "id": "r2",
+    "title": "Efficient fine-tuning with low-rank adapters",
+    "source": "arXiv",
+    "date": "2025-01-10",
+    "summary": "Plain-English summary: A method to adapt large models to new tasks using far fewer parameters. Helps teams customize models without retraining everything. Good for domain-specific apps.",
+    "url": "https://arxiv.org/abs/example2"
+  },
+  {
+    "id": "r3",
+    "title": "Evaluating reasoning in language models",
+    "source": "arXiv",
+    "date": "2025-01-05",
+    "summary": "Plain-English summary: New benchmarks and methods to measure whether models truly reason or just pattern-match. Important for trust and safety in decision-support tools.",
+    "url": "https://arxiv.org/abs/example3"
+  }
+]

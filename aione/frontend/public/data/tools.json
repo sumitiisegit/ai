@@ -1,0 +1,66 @@
+[
+  {
+    "id": "t1",
+    "name": "Writing assistant",
+    "description": "Draft and refine emails, reports, and content with AI suggestions.",
+    "category": "writing_content",
+    "tags": ["beginner", "business"],
+    "url": "https://example.com/tools/writing"
+  },
+  {
+    "id": "t2",
+    "name": "Code completion & chat",
+    "description": "Inline code suggestions and chat for developers. Supports Java, .NET, and more.",
+    "category": "coding_development",
+    "tags": ["developer"],
+    "url": "https://example.com/tools/code-chat"
+  },
+  {
+    "id": "t3",
+    "name": "Image generation from text",
+    "description": "Create images from short text prompts for design and prototyping.",
+    "category": "video_design",
+    "tags": ["beginner", "developer"],
+    "url": "https://example.com/tools/image-gen"
+  },
+  {
+    "id": "t4",
+    "name": "Meeting notes & summaries",
+    "description": "Turn meetings into structured notes and action items automatically.",
+    "category": "business_operations",
+    "tags": ["business"],
+    "url": "https://example.com/tools/meeting-notes"
+  },
+  {
+    "id": "t5",
+    "name": "Earnings call summaries",
+    "description": "Plain-English summaries of company earnings and calls. Analysis only, not advice.",
+    "category": "stock_analysis",
+    "tags": ["business"],
+    "url": "https://example.com/tools/earnings-summary"
+  },
+  {
+    "id": "t6",
+    "name": "Blog and social drafts",
+    "description": "Generate and edit blog posts and social content with a few prompts.",
+    "category": "writing_content",
+    "tags": ["beginner", "business"],
+    "url": "https://example.com/tools/blog-drafts"
+  },
+  {
+    "id": "t7",
+    "name": "API and doc generator",
+    "description": "Generate API clients and documentation from OpenAPI specs.",
+    "category": "coding_development",
+    "tags": ["developer"],
+    "url": "https://example.com/tools/api-doc"
+  },
+  {
+    "id": "t8",
+    "name": "Market trend summaries",
+    "description": "AI-powered market and sector overviews. Analysis only, not investment advice.",
+    "category": "stock_analysis",
+    "tags": ["business"],
+    "url": "https://example.com/tools/market-trends"
+  }
+]
